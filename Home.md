@@ -3,4 +3,4 @@ Hi, this is the place where you should be able to find some relevant documentati
 Index
 ==
 
-- [Db documentation]()
+- [Db documentation](https://github.com/vctr90/expenses-tracker-api/wiki/Db-documentation)
