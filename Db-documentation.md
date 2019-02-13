@@ -1,6 +1,3 @@
-Db documentation
-===
-
 The aim behind this document is to let you know how to set the database for this project up as well as some other important comments.
 
 Steps
@@ -21,6 +18,7 @@ db.createUser(
 ```
 More info about roles and privileges for users [MongoDb documentation about roles](https://docs.mongodb.com/manual/reference/built-in-roles/). For development purposes, I recommend `dbOwner`. It gives us permissions enough to admin the db and read & write privileges.
 
+After all of this, you will have the new user with privileges enough for the development phase. Rmember that `DB_USER` and `DB_PASSWORD` should match the user and password for the user creation command previously exposed.
 
 ***
 
