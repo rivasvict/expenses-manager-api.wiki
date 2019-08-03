@@ -1,1 +1,36 @@
-## Document description of data model
+Document description of data model
+====
+
+### Motivation
+
+The idea behind this document is to have a clear idea and details about how the data is modeled in the expenses tracker application.
+
+### Instances of the system:
+
+1. **User**
+2. **Accounts:**
+3. **Categories** (of expenses)
+4. **Expenses**
+
+### Some definitions:
+
+1. **User:** It is the main instance of the system. This instance can only have a one to many relationship with Accounts. An user can have many accounts but an account cannot be related to more than one user.
+3. **Accounts:** These are the instances that group root categories (categories without parent categories). A root category can ONLY have a relation to one account while an account can have multiple categories related to it. NO categories or expenses can be shared among accounts.
+2. **Categories:** Are the way to classify expenses and other categories (sub-categories). This instance is a tree of expenses and or categories (See image) [https://drive.google.com/file/d/1tRYBqBtxMIU-1HzR72MYlvP5bSebfjiV/view?usp=sharing](Data structure example). Also, the whole idea of categories is that we can have a sum of all of its immediate children, regardless their children type (expense or category). No category can be parent of another category that is in an upper node level in the tree branch.
+4. **Expenses:** Are the number they user enters to register a expense. These should save a date and a number representing the cost of the expense.These are the leafs of our tree, meaning that they cannot have children and can ONLY be related to categories. These instances is what we use to sum and calculate the total of expenses of a category plus the sum of other total of sibling category.
+
+### Instances data definition:
+
+**CONSIDERATION:** Please consider this system is meant to work with a [document oriented database](https://en.wikipedia.org/wiki/Document-oriented_database).
+
+**Users:**
+- Name: String
+- Last Name: String
+- Password: String (Hashed password)
+- Email:
+
+**Account:**
+
+**Categories:**
+
+**Expenses:**
