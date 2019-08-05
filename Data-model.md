@@ -24,6 +24,7 @@ The idea behind this document is to have a clear idea and details about how the 
 **CONSIDERATION:** Please consider this system is meant to work with a [document oriented database](https://en.wikipedia.org/wiki/Document-oriented_database).
 
 **Users:**
+- id: String
 - Name: String
 - Last Name: String
 - Password: String (Hashed password)
@@ -31,12 +32,14 @@ The idea behind this document is to have a clear idea and details about how the 
 - Accounts: <Array>String (reference to account)
 
 **Account:**
+- id: String
 - Name: String
 - Currency: <Enum> (USD - CAD)
 - Description: String
 - Categories: <Array> String (reference to category)
 
 **Categories:**
+- id: String
 - Name: String
 - Description: String
 - Creation date: date
@@ -44,5 +47,9 @@ The idea behind this document is to have a clear idea and details about how the 
 - Expenses: <Expenses> (embedded expenses documents)
 
 **Expenses:**
+- id: String
 - Ammount: String
 - Description: String
+
+### The data model diagram
+https://drive.google.com/file/d/1g4LdwaxgkuEWsg4u-DWGylwfddO5gTYM/view?usp=sharing
