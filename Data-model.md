@@ -53,3 +53,7 @@ The idea behind this document is to have a clear idea and details about how the 
 
 ### The data model diagram
 https://drive.google.com/file/d/1g4LdwaxgkuEWsg4u-DWGylwfddO5gTYM/view?usp=sharing
+
+### For implementation
+
+As for implementation we are going to use [model tree structures pattern](https://docs.mongodb.com/manual/tutorial/model-tree-structures-with-ancestors-array/) because this approach simplifies the work with subtrees (normally querying descendants for summarizing category totals)
