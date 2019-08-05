@@ -4,3 +4,4 @@ Index
 ==
 
 - [Db documentation](https://github.com/vctr90/expenses-tracker-api/wiki/Db-documentation)
+- [Data model](https://github.com/vctr90/expenses-tracker-api/wiki/Data-model)
