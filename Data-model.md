@@ -52,6 +52,7 @@ The idea behind this document is to have a clear idea and details about how the 
 - id: \<String\>
 - Ammount: \<String\>
 - Description: \<String\>
+- Date: \<Date\>
 
 ### The data model diagram
 https://drive.google.com/file/d/1g4LdwaxgkuEWsg4u-DWGylwfddO5gTYM/view?usp=sharing
