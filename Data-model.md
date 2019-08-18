@@ -32,28 +32,30 @@ The idea behind this document is to have a clear idea and details about how the 
 - Accounts: <Array>String (reference to account)
 
 **Account:**
-- id: String
-- Name: String
-- Currency: <Enum> (USD - CAD)
-- Description: String
-- Categories: <Array> String (reference to category)
+- id: \<String\>
+- Name: \<String\>
+- Currency: \<Enum\> (USD - CAD)
+- Description: \<String\>
+- Categories: \<Array\> String (reference to category)
 
 **Categories:**
-- id: String
-- Name: String
-- Description: String
-- Creation date: date
-- Type: <Enum> (Income - Outcome)
-- Expenses: <Expenses> (embedded expenses documents)
+- id: \<String\>
+- Name: \<String\>
+- Description: \<String\>
+- Creation date: \<Date\>
+- Type: \<Enum\> (Income - Outcome)
+- Expenses: \<Expenses\> (embedded expenses documents)
+- Parent: \<Array\> String (reference to parent category)
+- Path: \<String\> path of Ids that belong to the same node tree
 
 **Expenses:**
-- id: String
-- Ammount: String
-- Description: String
+- id: \<String\>
+- Ammount: \<String\>
+- Description: \<String\>
 
 ### The data model diagram
 https://drive.google.com/file/d/1g4LdwaxgkuEWsg4u-DWGylwfddO5gTYM/view?usp=sharing
 
-### For implementation
+### For implementation (Of categories tree representation)
 
-As for implementation we are going to use [model tree structures pattern with materialized paths](https://docs.mongodb.com/manual/tutorial/model-tree-structures-with-materialized-paths/) because this approach simplifies the work with subtrees (normally querying descendants for summarizing category totals)
+As for implementation we are going to use [model tree structures pattern with materialized paths](https://docs.mongodb.com/manual/tutorial/model-tree-structures-with-materialized-paths/) because this approach simplifies the work with subtrees (normally querying descendants for summarizing category totals). It is also considered more performant than parent approach which was the second oprion
