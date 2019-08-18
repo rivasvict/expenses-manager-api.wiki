@@ -24,12 +24,12 @@ The idea behind this document is to have a clear idea and details about how the 
 **CONSIDERATION:** Please consider this system is meant to work with a [document oriented database](https://en.wikipedia.org/wiki/Document-oriented_database).
 
 **Users:**
-- id: String
-- Name: String
-- Last Name: String
-- Password: String (Hashed password)
-- Email: Srtring
-- Accounts: <Array>String (reference to account)
+- id: \<String\>
+- Name: \<String\>
+- Last Name: \<String\>
+- Password: \<String\> (Hashed password)
+- Email: \<String\>
+- Accounts: \<Array\> String (reference to account)
 
 **Account:**
 - id: \<String\>
