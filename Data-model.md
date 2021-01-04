@@ -50,7 +50,7 @@ The idea behind this document is to have a clear idea and details about how the 
 
 **Expenses:**
 - id: \<String\>
-- Ammount: \<String\>
+- Amount: \<String\>
 - Description: \<String\>
 - Date: \<Date\>
 
