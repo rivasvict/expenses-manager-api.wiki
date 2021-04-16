@@ -8,7 +8,7 @@ The idea behind this document is to have a clear idea and details about how the 
 ### Instances of the system:
 
 1. **User**
-2. **Accounts:**
+2. **Accounts**
 3. **Categories** (of expenses)
 4. **Expenses**
 
