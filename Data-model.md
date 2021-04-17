@@ -36,8 +36,8 @@ The idea behind this document is to have a clear idea and details about how the 
 - Name: \<String\>
 - Currency: \<Enum\> (USD - CAD)
 - Description: \<String\>
-- Categories_income: \<Array\> String (reference to category)
-- Categories_outcome: \<Array\> String (reference to category)
+- Income: \<Array\> String (reference to category)
+- Outcome: \<Array\> String (reference to category)
 
 **Categories:**
 - id: \<String\>
